@@ -2,7 +2,7 @@
 import "./bb.css";
 
 const GOOGLE_FORM_URL =
-  "https://docs.google.com/forms/d/e/1FAIpQLSdBzF2uxvI1VNnNr-IBf-2Q0b63KfUT0dyJg4L0fD_wyUfnKg/viewform?usp=publish-editor";
+  "https://docs.google.com/forms/d/e/1FAIpQLSdBzF2uxvI1VNnNr-IBf-2Q0b63KfUT0dyJg4L0fD_wyUfnKg/viewform?usp=preview";
 
 const FAQS = [
   {
@@ -21,7 +21,7 @@ const FAQS = [
   },
   {
     question: "When is Bidding Blitz scheduled?",
-    answer: "The event is scheduled for Friday, 20th November 2026.",
+    answer: "The event is scheduled for Monday, 18th January 2027.",
   },
   {
     question: "How is Bidding Blitz different from a traditional auction?",
@@ -58,11 +58,11 @@ function BiddingBlitz() {
 
           <a
             className="button button-primary"
-            //href={GOOGLE_FORM_URL}
+            href={GOOGLE_FORM_URL}
             target="_blank"
             rel="noopener noreferrer"
           >
-            COMING SOON!
+            REGISTER NOW!
           </a>
         </div>
       </section>
@@ -88,16 +88,9 @@ function BiddingBlitz() {
               The details are coming soon.
             </p>
 
-            {/*
-            <a
-              className="button button-outline"
-              //href={GOOGLE_FORM_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              I'm Interested <span>↗</span>
-            </a>
-            */}
+            
+            
+            
           </div>
         </div>
       </section>
@@ -135,11 +128,11 @@ function BiddingBlitz() {
 
         <a
           className="button button-primary"
-          //href={GOOGLE_FORM_URL}
+          href={GOOGLE_FORM_URL}
           target="_blank"
           rel="noopener noreferrer"
         >
-          COMING SOON!
+          GO!
         </a>
       </section>
     </main>
